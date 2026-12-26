@@ -3,8 +3,8 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/linkedin", "destination": "https://www.linkedin.com/in/ashar-f-415249131/", "permanent": false },
-    { "source": "/li", "destination": "https://www.linkedin.com/in/ashar-f-415249131/", "permanent": false },
+    { "source": "/linkedin", "destination": "https://www.linkedin.com/in/farooqashar/", "permanent": false },
+    { "source": "/li", "destination": "https://www.linkedin.com/in/farooqashar/", "permanent": false },
 
     { "source": "/github", "destination": "https://github.com/farooqashar", "permanent": false },
     { "source": "/gh", "destination": "https://github.com/farooqashar", "permanent": false },
