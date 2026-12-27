@@ -22,6 +22,7 @@
     { "source": "/meet", "destination": "https://calendly.com/asharfarooq/", "permanent": false },
 
     { "source": "/resume", "destination": "https://ashar.vercel.app/Ashar_Farooq_Resume.pdf", "permanent": false },
+    { "source": "/cv", "destination": "https://ashar.vercel.app/Ashar_Farooq_CV.pdf", "permanent": false },
 
     { "source": "/site", "destination": "https://ashar.vercel.app", "permanent": false },
     { "source": "/ai", "destination": "https://ai.asharfarooq.xyz/", "permanent": false },
