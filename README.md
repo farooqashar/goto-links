@@ -15,6 +15,7 @@ It's just a [`vercel.json`](./vercel.json) of redirects, deployed on Vercel. The
 | `/facebook`, `/fb` | Facebook |
 | `/calendly`, `/meet` | Calendly |
 | `/resume` | Résumé PDF |
+| `/cv` | CV PDF |
 | `/site` | ashar.vercel.app |
 | `/ai`, `/reading`, `/tools` | Side sites |
 | `/` and anything unknown | ashar.vercel.app |
